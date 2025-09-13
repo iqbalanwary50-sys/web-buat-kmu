@@ -1,0 +1,78 @@
+/* Biar fontnya cantik */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffb6c1, #ffd6e8, #fff0f5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  position: relative;   /* biar anak absolute ngikut kotak */
+  max-width: 800px;
+  padding: 40px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: center;
+  overflow: hidden;     /* kunci isi biar gak keluar kotak */
+}
+
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  color: #ff4d88;
+}
+
+p {
+  font-family: 'Comic Neue', cursive;
+  font-size: 1.2rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 1em;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  background: #ff4e88;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff2e6c;
+  transform: scale(1.05);
+}
+
+/* Animasi fade-in konten */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* Teddy bear */
+.bear {
+  position: absolute;
+  bottom: 10px;        /* mulai agak keluar di bawah */
+  right: 10px;
+  width: 90px;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }  /* jadi kayak naik-turun di dalam kotak */
+}

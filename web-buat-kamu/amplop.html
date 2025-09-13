@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amplop Cinta</title>
+<link rel="stylesheet" href="amplop.css">
+</head>
+<body>
+  <div class="love-background"></div>
+  <div class="envelope" id="envelope">
+    <div class="pocket"></div>
+    <div class="flap"></div>
+
+    <div class="letter">
+      <h3>Hai, Kamu ❤️</h3>
+      <p>Aku udah lama nyimpen perasaan ini...</p>
+      <p>Sebenarnya aku suka sama kamu 💕</p>
+      <p>udah cuma itu aja</p>
+    </div>
+
+    <div class="hint">Klik amplopnya</div>
+  </div>
+
+  <script>
+    const env = document.getElementById('envelope');
+    env.addEventListener('click', () => {
+      env.classList.add('open'); // sekali buka
+    }, { once: true });
+  </script>
+  <script src="jslove.js"></script>
+</body>
+<footer style="text-align:center; padding:10px; background:#f0f0f0; color:#333;">
+  &copy; 2025 Iqbal. To you
+</footer>
+</html>

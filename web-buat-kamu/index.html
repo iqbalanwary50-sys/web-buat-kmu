@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Dulu ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="header-text">Halo Cantik ❤️</div>
+  <div class="container">
+    <h1>Masukkan password dulu 💌</h1>
+    <input type="password" id="pass" placeholder="Tulis password di sini...">
+    <br>
+    <button onclick="cekPassword()">Masuk</button>
+    <p id="error"></p>
+  </div>
+
+  <script>
+    function cekPassword() {
+      let pw = document.getElementById("pass").value.trim();
+      if (pw.toLowerCase() === "kamu cantik") { 
+        window.location.href = "page1.html"; // kalau benar, masuk halaman berikutnya
+      } else {
+        document.getElementById("error").innerText = "❌ Password salah, coba lagi ya 😢";
+      }
+    }
+  </script>
+</body>
+<footer style="text-align:center; padding:10px; background:#f0f0f0; color:#333;">
+  &copy; 2025 Iqbal. To you
+</footer>
+</html>

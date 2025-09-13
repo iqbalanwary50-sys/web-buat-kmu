@@ -1,0 +1,86 @@
+/* Style dasar halaman */
+head {background-color: #ff4d88;}
+.header-text {
+  position: absolute;
+  top: 10px;
+  width: 100%;
+  font-size: 38px;
+  font-weight: normal;
+  font-family: 'Pacifico', cursive;  /* font lucu */
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: slideText 10s linear infinite;
+}
+
+@keyframes slideText {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+.header-text {
+  animation: slideText 10s linear infinite;
+}
+
+@keyframes slideText {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+body {
+  background: linear-gradient(135deg, #ffb3d9, #ff99cc);
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Kotak utama */
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 350px;
+}
+
+/* Judul */
+h1 {
+  color: #ff4d88;
+  margin-bottom: 20px;
+}
+
+/* Input password */
+input[type="password"] {
+  padding: 10px;
+  width: 80%;
+  border: 2px solid #ff99cc;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+/* Tombol */
+button {
+  background-color: #ff4d88;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #e6005c;
+}
+
+/* Error message */
+#error {
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+}
